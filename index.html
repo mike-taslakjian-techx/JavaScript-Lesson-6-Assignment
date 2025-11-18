@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Lesson 6 Assignment</title>
+        <meta charset="UTF-8" />
+        <meta name="author" content="Mike Taslakjian" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body class="flex-column">
+        <div class="cookie-consent flex-column">
+            <div class="modal flex-column">
+                <p>Please accept cookies to proceed</p>
+                <button>Accept</button>
+            </div>
+        </div>
+        <h1>Lesson 6 Assignment</h1>
+        <main>
+            <form class="localStorage flex-column">
+                <div>
+                    <label>Name: </label>
+                    <input type="text" name="name" placeholder="John Doe" required />
+                </div>
+                <div>
+                    <label>Email: </label>
+                    <input type="email" name="email" placeholder="example@example.com" required />
+                </div>
+                <button>Submit</button>
+            </form>
+            <section class="sessionStorage flex-column">
+                <textarea rows="5"></textarea>
+                <button>Save Note</button>
+            </section>
+            <section class="joke-container flex-column">
+                <button>Get Joke</button>
+                <div class="joke"></div>
+            </section>
+            <section class="countdown flex-column">
+                <button>Start Countdown</button>
+                <p></p>
+            </section>
+            <section class="tick flex-column">
+                <button id="start-ticking">Start Ticking</button>
+                <button id="stop-ticking">Stop Ticking</button>
+            </section>
+        </main>
+        <button id="clear">Clear All</button>
+        <script src="main.js"></script>
+    </body>
+</html>

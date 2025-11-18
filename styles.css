@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    padding: 20px;
+}
+
+.flex-column {
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+body {
+    height: 100vh; 
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+form,
+.sessionStorage,
+.joke-container,
+.countdown,
+.tick {
+    border: 1px solid black;
+    box-shadow: 0 0 5px;
+    border-radius: 10px;
+    padding: 12px;
+    height: 200px;
+    min-width: 250px;
+    justify-content: center;
+}
+
+input {
+    height: 25px;
+    padding: 2px 5px;
+}
+
+label {
+    font-size: 1.1rem;
+}
+
+button {
+    padding: 8px;
+    width: 85px;
+    cursor: pointer;
+}
+
+textarea {
+    resize: vertical;
+    padding: 5px;
+}
+
+.cookie-consent { 
+    position: fixed;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.modal {
+    width: 400px;
+    height: 300px;
+    background-color: #FFF;
+    border-radius: 10px;
+    box-shadow: 0 0 5px;
+    display: flex;
+    justify-content: center;
+}
+
+.cookie-consent { 
+    font-size: 1.15rem;
+}
+
+.joke-container,
+.countdown {
+    justify-content: unset;
+}
+
+.countdown p {
+    font-size: 1.3rem;
+    margin-top: 15px;
+}
